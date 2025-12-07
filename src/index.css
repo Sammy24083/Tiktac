@@ -1,0 +1,21 @@
+/* Minimal reset + base styles. Tailwind utilities are provided by the CDN script in index.html. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #eef8ff; /* light background if you don't apply Tailwind classes */
+  color: #0f172a;
+}
+
+/* Keep this file small — use Tailwind utility classes in JSX for styling. */
